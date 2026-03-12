@@ -1,0 +1,349 @@
+<!-- Navbar -->
+<nav class="navbar is-fixed-top" role="navigation" aria-label="main navigation">
+  <div class="container">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="#hero">
+        <h1 class="title is-4 has-text-primary" style="margin-bottom: 0;">PULSE <span class="has-text-white">GYM</span></h1>
+      </a>
+      <a role="button" class="navbar-burger" [class.is-active]="isMenuOpen" aria-label="menu" aria-expanded="false" data-target="navbarMenu" (click)="toggleMenu()">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div id="navbarMenu" class="navbar-menu" [class.is-active]="isMenuOpen">
+      <div class="navbar-end">
+        <a class="navbar-item" href="#about" (click)="closeMenu()">Про нас</a>
+        <a class="navbar-item" href="#services" (click)="closeMenu()">Послуги</a>
+        <a class="navbar-item" href="#pricing" (click)="closeMenu()">Абонементи</a>
+        <a class="navbar-item" href="#trainers" (click)="closeMenu()">Тренери</a>
+        <a class="navbar-item" href="#gallery" (click)="closeMenu()">Галерея</a>
+        <a class="navbar-item" href="#contact" (click)="closeMenu()">Контакти</a>
+        <div class="navbar-item">
+          <div class="buttons">
+            <a class="button is-primary" href="#contact">Записатися</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Bottom Navigation -->
+<div class="mobile-nav is-hidden-tablet">
+  <div class="columns is-mobile">
+    <a href="#hero" class="nav-btn column">
+      <i class="fas fa-home"></i>
+      <span>Головна</span>
+    </a>
+    <a href="#services" class="nav-btn column">
+      <i class="fas fa-dumbbell"></i>
+      <span>Послуги</span>
+    </a>
+    <a href="#pricing" class="nav-btn column">
+      <i class="fas fa-tags"></i>
+      <span>Ціни</span>
+    </a>
+    <a href="#gallery" class="nav-btn column">
+      <i class="fas fa-images"></i>
+      <span>Галерея</span>
+    </a>
+    <a href="#contact" class="nav-btn column">
+      <i class="fas fa-map-marker-alt"></i>
+      <span>Де ми?</span>
+    </a>
+  </div>
+</div>
+
+<!-- Hero Section -->
+<section id="hero" class="hero is-fullheight">
+  <div class="hero-body">
+    <div class="container has-text-centered">
+      <p class="title is-1 is-spaced">Твій ритм — Твоя перемога!</p>
+      <p class="subtitle is-3">Сучасний тренажерний зал у Камʼянці-Подільському</p>
+      <a class="button is-primary is-large is-rounded" href="#pricing">Почати тренування</a>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section section-dark py-6">
+  <div class="container py-6">
+    <div class="columns is-vcentered">
+      <div class="column is-6">
+        <h2 class="title is-2">Pulse Gym Club</h2>
+        <p class="content is-size-5">
+          Ми створили місце, де енергія пульсує в кожному русі. Pulse Gym — це не просто зал, це спільнота однодумців, які прагнуть до кращої версії себе.
+        </p>
+        <p class="content is-size-5">
+          Сучасне обладнання, професійні тренери та драйвова атмосфера — у нас є все для твого прогресу.
+        </p>
+        <ul class="is-size-5">
+          <li><span class="has-text-primary"><i class="fas fa-check"></i></span> Площа понад 500 м²</li>
+          <li><span class="has-text-primary"><i class="fas fa-check"></i></span> Професійна кардіо-зона</li>
+          <li><span class="has-text-primary"><i class="fas fa-check"></i></span> Зона вільних ваг</li>
+          <li><span class="has-text-primary"><i class="fas fa-check"></i></span> Групові тренування</li>
+        </ul>
+      </div>
+      <div class="column is-6">
+        <figure class="image is-4by3">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1975&auto=format&fit=crop" class="is-rounded" alt="Сучасний інтер'єр Pulse Gym Club у Кам'янці-Подільському">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="section py-6">
+  <div class="container py-6">
+    <h2 class="title is-2 has-text-centered mb-6">Наші послуги</h2>
+    <div class="columns is-multiline">
+      <div class="column is-4">
+        <div class="card pulse-card">
+          <div class="card-content">
+            <div class="has-text-centered mb-4">
+              <span class="icon is-large has-text-primary">
+                <i class="fas fa-dumbbell fa-2x"></i>
+              </span>
+            </div>
+            <h3 class="title is-4 has-text-centered">Тренажерний зал</h3>
+            <p class="has-text-centered">Великий вибір тренажерів для всіх груп м'язів від провідних виробників.</p>
+          </div>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="card pulse-card">
+          <div class="card-content">
+            <div class="has-text-centered mb-4">
+              <span class="icon is-large has-text-primary">
+                <i class="fas fa-user-friends fa-2x"></i>
+              </span>
+            </div>
+            <h3 class="title is-4 has-text-centered">Персональні тренування</h3>
+            <p class="has-text-centered">Індивідуальний підхід та програма харчування від професіоналів.</p>
+          </div>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="card pulse-card">
+          <div class="card-content">
+            <div class="has-text-centered mb-4">
+              <span class="icon is-large has-text-primary">
+                <i class="fas fa-running fa-2x"></i>
+              </span>
+            </div>
+            <h3 class="title is-4 has-text-centered">Групові заняття</h3>
+            <p class="has-text-centered">Йога, TRX, Кроссфіт — знайди свій ідеальний формат тренувань.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Section -->
+<section id="pricing" class="section section-dark py-6">
+  <div class="container py-6">
+    <h2 class="title is-2 has-text-centered mb-6">Абонементи</h2>
+    <div class="columns">
+      <div class="column is-4">
+        <div class="card pulse-card" style="height: 100%;">
+          <div class="card-content has-text-centered">
+            <p class="title is-4">Базовий</p>
+            <p class="subtitle is-1">800 ₴</p>
+            <p class="mb-5">/місяць</p>
+            <ul class="mb-5">
+              <li>Доступ до залу з 7:00 до 22:00</li>
+              <li>Безлімітне відвідування</li>
+              <li>Вступний інструктаж</li>
+            </ul>
+            <button class="button is-primary is-fullwidth">Придбати</button>
+          </div>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="card pulse-card" style="height: 100%; transform: scale(1.05); border-color: #ff9f43 !important;">
+          <div class="card-content has-text-centered">
+            <span class="tag is-link is-medium mb-4">Популярний</span>
+            <p class="title is-4">Студентський</p>
+            <p class="subtitle is-1">600 ₴</p>
+            <p class="mb-5">/місяць</p>
+            <ul class="mb-5">
+              <li>Для студентів та школярів</li>
+              <li>Доступ до 16:00</li>
+              <li>Всі переваги залу</li>
+            </ul>
+            <button class="button is-primary is-fullwidth">Придбати</button>
+          </div>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="card pulse-card" style="height: 100%;">
+          <div class="card-content has-text-centered">
+            <p class="title is-4">Річний Pulse</p>
+            <p class="subtitle is-1">7500 ₴</p>
+            <p class="mb-5">/рік</p>
+            <ul class="mb-5">
+              <li>Повний безліміт на рік</li>
+              <li>Заморозка до 30 днів</li>
+              <li>2 гостьових візити</li>
+            </ul>
+            <button class="button is-primary is-fullwidth">Придбати</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trainers Section -->
+<section id="trainers" class="section py-6">
+  <div class="container py-6">
+    <h2 class="title is-2 has-text-centered mb-6">Наші тренери</h2>
+    <div class="columns is-centered">
+      <div class="column is-4">
+        <div class="card pulse-card">
+          <div class="card-image">
+            <figure class="image is-square">
+              <img src="/denys.jpg" alt="Денис Столяр">
+            </figure>
+          </div>
+          <div class="card-content">
+            <p class="title is-4">Денис Столяр</p>
+            <p class="subtitle is-6 mb-2">Тренер з боксу та функціонального тренінгу</p>
+            <p class="is-size-7">Навчає боксу з нуля, проводить функціональні тренування для загальної форми, індивідуальні та групові заняття.</p>
+          </div>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="card pulse-card">
+          <div class="card-image">
+            <figure class="image is-square">
+              <img src="/anastasiia.jpg" alt="Анастасія">
+            </figure>
+          </div>
+          <div class="card-content">
+            <p class="title is-4">Анастасія</p>
+            <p class="subtitle is-6 mb-2">Фітнес-експерт, реабілітолог</p>
+            <p class="is-size-7">Допоможе побудувати здорове тіло, навчить тренуватися без страху та болю, допоможе повернутися у форму після перерв чи травм.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="section section-dark py-6">
+  <div class="container py-6">
+    <h2 class="title is-2 has-text-centered mb-6">Галерея</h2>
+    <div class="columns is-multiline">
+      <div class="column is-3">
+        <div class="image-container">
+          <figure class="image is-4by5">
+            <img src="/gym-1.jpg" alt="Галерея Pulse Gym 1" class="is-rounded gallery-img">
+          </figure>
+        </div>
+      </div>
+      <div class="column is-3">
+        <div class="image-container">
+          <figure class="image is-4by5">
+            <img src="/gym-2.jpg" alt="Галерея Pulse Gym 2" class="is-rounded gallery-img">
+          </figure>
+        </div>
+      </div>
+      <div class="column is-3">
+        <div class="image-container">
+          <figure class="image is-4by5">
+            <img src="/gym-3.jpg" alt="Галерея Pulse Gym 3" class="is-rounded gallery-img">
+          </figure>
+        </div>
+      </div>
+      <div class="column is-3">
+        <div class="image-container">
+          <figure class="image is-4by5">
+            <img src="/gym-4.jpg" alt="Галерея Pulse Gym 4" class="is-rounded gallery-img">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section section-dark py-6">
+  <div class="container py-6">
+    <div class="columns">
+      <div class="column is-6">
+        <h2 class="title is-2">Де ми знаходимось?</h2>
+        <div class="content is-size-5 mb-5">
+          <p><i class="fas fa-map-marker-alt has-text-primary mr-2"></i> пр-т Грушевського, 50б, Камʼянець-Подільський, 32300</p>
+          <p><i class="fas fa-phone has-text-primary mr-2"></i> +38 (098) 123 45 67</p>
+          <div class="mt-4">
+            <p class="is-weight-bold has-text-primary mb-2"><i class="fas fa-clock mr-2"></i> Графік роботи:</p>
+            <ul style="list-style: none; margin-left: 0; padding-left: 1.5rem;">
+              <li>Пн-Пт: 09:00 - 21:00</li>
+              <li>Сб: 09:00 - 16:00</li>
+              <li>Нд: вихідний</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Simple Contact Form -->
+        <form class="box has-background-darker">
+          <div class="field">
+            <label class="label has-text-white">Ім'я</label>
+            <div class="control">
+              <input class="input" type="text" placeholder="Твоє ім'я">
+            </div>
+          </div>
+          <div class="field">
+            <label class="label has-text-white">Телефон</label>
+            <div class="control">
+              <input class="input" type="tel" placeholder="+38 (0__) ___ __ __">
+            </div>
+          </div>
+          <div class="field">
+            <div class="control">
+              <button class="button is-primary is-fullwidth">Надіслати заявку</button>
+            </div>
+          </div>
+        </form>
+      </div>
+      <div class="column is-6">
+        <!-- Google Maps Embed -->
+        <div class="image is-4by3" style="overflow: hidden; border-radius: 8px; border: 2px solid #32ff7e;">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2616.5168010419356!2d26.5891048!3d48.6744696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4733b9003f3164bd%3A0x61d5eafd74e1455a!2sPulse%20gym%20club!5e0!3m2!1suk!2sua!4v1710258700000!5m2!1suk!2sua" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="content has-text-centered">
+    <h2 class="title is-4 has-text-primary">PULSE GYM CLUB</h2>
+    <div class="mb-5">
+      <a href="https://www.instagram.com/pulse_kp?igsh=eTNiejhwcnR1c2k4" target="_blank" class="icon is-medium has-text-white"><i class="fab fa-instagram fa-lg"></i></a>
+    </div>
+    <p>© 2026 Pulse Gym Club. Всі права захищені.</p>
+    <p class="is-size-7 has-text-grey">Розроблено спеціально для найкращих атлетів міста.</p>
+    <hr style="background-color: #333; height: 1px; margin: 1.5rem auto; width: 50%;">
+    <p class="is-size-6">
+      Designed by <span class="has-text-primary">Vyluk</span> | 
+      <a href="https://github.com/IT-Kamianets/pulse-gym-club.itkamianets.com" target="_blank" class="has-text-grey-light">
+        <i class="fab fa-github mr-1"></i> GitHub Repository
+      </a>
+    </p>
+  </div>
+</footer>
